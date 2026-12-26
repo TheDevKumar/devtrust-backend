@@ -121,6 +121,7 @@ Backend Ledger Team
     `;
 
     return await sendEmail(userEmail, subject, text, html);
+    
 };
 
 async function sendTransactionEmail(userEmail, name, amount, toAccount) {
